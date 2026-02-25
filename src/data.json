@@ -1,0 +1,26 @@
+{
+    "title": "ZEROSIX",
+    "description": "Just a number.",
+    "favicon": "/favicon.ico",
+    "name": "ZEROSIX",
+    "bio": "Just a number.",
+    "avatar": "/profile.png",
+    "links": [
+        {
+            "label": "DevTools",
+            "url": "https://devtools.zerosix.id",
+            "icon": "Code"
+        }
+    ],
+    "socials": [
+        {
+            "platform": "Mail",
+            "url": "hai@zerosix.id"
+        }
+    ],
+    "theme": {
+        "primaryColor": "#3b82f6",
+        "secondaryColor": "#1d4ed8",
+        "backgroundColor": "#0f172a"
+    }
+}
